@@ -53,11 +53,11 @@
 @import url('https://fonts.googleapis.com/css?family=Kavoon');
 @import url('https://fonts.googleapis.com/css?family=Slabo 27px');
 
-$presentation-title-slide-text-align: left;
+$presentation-title-slide-text-align: right;
 
 .reveal .slide-logo {       /*-- use for small image renderings --*/
   max-height: unset !important;
-  height: 120px !important;
+  height: 140px !important;
 }
 
 /* adding background to inline code elements */
@@ -234,6 +234,10 @@ $presentation-heading-text-shadow: 1px 1px white;  //#e9cee5
 
 .huge {
   font-size: 3em;
+}
+
+.lineheight {
+  line-height: 1 !important;
 }
 
 .red{

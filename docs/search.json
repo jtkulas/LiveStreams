@@ -522,7 +522,7 @@
     "href": "slides/2026/11_17_26/notes.html",
     "title": "",
     "section": "",
-    "text": "Admonitions (also called callouts, alerts, or notices) are highlighted blocks for notes, tips, warnings, etc. Your Quarto extension uses the simple AsciiDoc-style paragraph syntax (NOTE:, WARNING:, etc.). There is no single universal standard, but many documentation systems and markup languages define overlapping sets of types, often with a severity hierarchy. The core five that appear most frequently are Note, Tip, Important, Caution, and Warning.\n\nMajor systems and their types\nAsciiDoc (the direct model for your extension)\nTypes: NOTE, TIP, IMPORTANT, CAUTION, WARNING.\nSyntax: WARNING: text for a single paragraph, or [WARNING] + block delimiters for complex content.\nDistinction: Use CAUTION to advise acting carefully; use WARNING for actual danger, harm, or consequences.\nQuarto Callouts\nTypes: note, tip, important, caution, warning (nearly identical to AsciiDoc).\nSyntax: ::: {.callout-note} ... ::: (more verbose than the paragraph style your extension adds).\nGitHub Alerts (and similar in GitLab)\nTypes: NOTE, TIP, IMPORTANT, WARNING, CAUTION.\nSyntax: blockquote starting with &gt; [!NOTE] (or the other types). These are a platform extension, not part of CommonMark or GFM.\nreStructuredText / Sphinx\nTypes: attention, caution, danger, error, hint, important, note, tip, warning, seealso.\nSyntax: .. note:: (or other type) as a directive. These are classic and widely used in Python and technical docs.\nMkDocs Material\nTypes (with aliases): note, abstract/summary/tldr, info, tip/hint/important, success, question, warning/caution/attention, failure/error, danger, bug, example, quote.\nSyntax: !!! note (or ??? for collapsible) with indented content. Highly customizable with icons and colors.\nObsidian Callouts\nTypes (with aliases): note, abstract/summary/tldr, info, todo, tip/hint/important, success/check/done, question/help/faq, warning/caution/attention, failure/fail/missing, danger/error, bug, example, quote/cite.\nSyntax: &gt; [!note] (or with +/- for open/collapsed by default, plus optional title). Very flexible for personal knowledge bases.\nDocusaurus\nTypes: note, tip, info, warning, danger (plus some aliases such as caution).\nSyntax: :::note … :::.\nMyST Markdown (used in Jupyter Book and similar)\nTypes: note, attention, important, caution, hint, warning, seealso, tip, danger, error.\nSimilar in spirit to Sphinx directives, with good compatibility notes for other systems.\nDITA\nUses a &lt;note&gt; element with a type attribute. Common values include note, tip, important, caution, danger, warning, notice, attention, remember, restriction, and others. Some types (especially danger/warning/notice) are aligned with ANSI Z535 and ISO 3864 safety standards. There is also a more structured &lt;hazardstatement&gt; for formal safety messaging.\n\n\nSafety and style-guide standards\nANSI Z535.6 (product safety information in manuals and collateral materials) defines signal words with a clear severity hierarchy:\n- DANGER — will result in death or serious injury\n- WARNING — could result in death or serious injury\n- CAUTION — may result in minor or moderate injury\n- NOTICE — no personal injury (property damage or important non-hazard information)\nThese influence many technical-writing systems (including parts of DITA and Metanorma). Related standards such as ISO 3864 cover similar concepts.\nGoogle Developer Documentation Style Guide recommends: Note, Caution, Warning, and Success. It emphasizes using them sparingly.\nMetanorma extends AsciiDoc with additional types such as DANGER and SAFETY PRECAUTION.\n\n\nPractical notes for a session\n\nThe five-type set (Note / Tip / Important / Caution / Warning) is the most portable and widely recognized.\n\nSyntax is highly fragmented in Markdown (no CommonMark standard yet; there have been long-running discussions about directives or blockquote-based alerts). AsciiDoc, RST, and DITA are more standardized.\n\nSeverity hierarchies and visual cues (color, icon) vary by tool, but the underlying intent (supplemental info → tips → important constraints → cautions → warnings) is consistent.\n\nUseful references to cite: AsciiDoc docs (for the syntax your extension emulates), Sphinx/RST, MkDocs Material, Obsidian, DITA language reference, and ANSI Z535.6 for the safety-oriented side.\n\nThese cover the main specifications and conventions you can reference alongside Quarto callouts and GitHub alerts."
+    "text": "Admonitions (also called callouts, alerts, or notices) are highlighted blocks for notes, tips, warnings, etc. Your Quarto extension uses the simple AsciiDoc-style paragraph syntax (NOTE:, WARNING:, etc.). There is no single universal standard, but many documentation systems and markup languages define overlapping sets of types, often with a severity hierarchy. The core five that appear most frequently are Note, Tip, Important, Caution, and Warning.\n\nMajor systems and their types\nAsciiDoc (the direct model for your extension)\nTypes: NOTE, TIP, IMPORTANT, CAUTION, WARNING.\nSyntax: WARNING: text for a single paragraph, or [WARNING] + block delimiters for complex content.\nDistinction: Use CAUTION to advise acting carefully; use WARNING for actual danger, harm, or consequences.\nQuarto Callouts\nTypes: note, tip, important, caution, warning (nearly identical to AsciiDoc).\nSyntax: ::: {.callout-note} ... ::: (more verbose than the paragraph style your extension adds).\nGitHub Alerts (and similar in GitLab)\nTypes: NOTE, TIP, IMPORTANT, WARNING, CAUTION.\nSyntax: blockquote starting with &gt; [!NOTE] (or the other types). These are a platform extension, not part of CommonMark or GFM.\nreStructuredText / Sphinx\nTypes: attention, caution, danger, error, hint, important, note, tip, warning, seealso.\nSyntax: .. note:: (or other type) as a directive. These are classic and widely used in Python and technical docs.\nMkDocs Material\nTypes (with aliases): note, abstract/summary/tldr, info, tip/hint/important, success, question, warning/caution/attention, failure/error, danger, bug, example, quote.\nSyntax: !!! note (or ??? for collapsible) with indented content. Highly customizable with icons and colors.\nObsidian Callouts\nTypes (with aliases): note, abstract/summary/tldr, info, todo, tip/hint/important, success/check/done, question/help/faq, warning/caution/attention, failure/fail/missing, danger/error, bug, example, quote/cite.\nSyntax: &gt; [!note] (or with +/- for open/collapsed by default, plus optional title). Very flexible for personal knowledge bases.\nDocusaurus\nTypes: note, tip, info, warning, danger (plus some aliases such as caution).\nSyntax: :::note … :::.\nMyST Markdown (used in Jupyter Book and similar)\nTypes: note, attention, important, caution, hint, warning, seealso, tip, danger, error.\nSimilar in spirit to Sphinx directives, with good compatibility notes for other systems.\nDITA\nUses a &lt;note&gt; element with a type attribute. Common values include note, tip, important, caution, danger, warning, notice, attention, remember, restriction, and others. Some types (especially danger/warning/notice) are aligned with ANSI Z535 and ISO 3864 safety standards. There is also a more structured &lt;hazardstatement&gt; for formal safety messaging.\n\n\nSafety and style-guide standards\nANSI Z535.6 (product safety information in manuals and collateral materials) defines signal words with a clear severity hierarchy:\n- DANGER — will result in death or serious injury\n- WARNING — could result in death or serious injury\n- CAUTION — may result in minor or moderate injury\n- NOTICE — no personal injury (property damage or important non-hazard information)\nThese influence many technical-writing systems (including parts of DITA and Metanorma). Related standards such as ISO 3864 cover similar concepts.\nGoogle Developer Documentation Style Guide recommends: Note, Caution, Warning, and Success. It emphasizes using them sparingly.\nMetanorma extends AsciiDoc with additional types such as DANGER and SAFETY PRECAUTION.\n\n\nPractical notes for a session\n\nThe five-type set (Note / Tip / Important / Caution / Warning) is the most portable and widely recognized.\n\nSyntax is highly fragmented in Markdown (no CommonMark standard yet; there have been long-running discussions about directives or blockquote-based alerts). AsciiDoc, RST, and DITA are more standardized.\n\nSeverity hierarchies and visual cues (color, icon) vary by tool, but the underlying intent (supplemental info → tips → important constraints → cautions → warnings) is consistent.\n\nUseful references to cite: AsciiDoc docs (for the syntax your extension emulates), Sphinx/RST, MkDocs Material, Obsidian, DITA language reference, and ANSI Z535.6 for the safety-oriented side.\n\nThese cover the main specifications and conventions you can reference alongside Quarto callouts and GitHub alerts.\nIn JupyterLab:\npip install jupyterlab_myst\n:::{note}\nThis is a note.\n:::\n\n:::{warning}\nWatch out!\n:::\n\n:::{tip} Optional custom title\nHere’s a helpful tip.\n:::\n\n:::{admonition} Custom Title\n:class: caution\nYou can also use the generic admonition directive.\n:::"
   },
   {
     "objectID": "slides/2026/11_17_26/index.html#open-office-hours-november-17-2026",
@@ -642,5 +642,110 @@
     "title": "R is for Authoring!!",
     "section": " &  Session Info (November 24, 2026):",
     "text": "&  Session Info (November 24, 2026):\n\n\n\n\nR version 4.5.0 (2025-04-11 ucrt)\nPlatform: x86_64-w64-mingw32/x64\nRunning under: Windows 10 x64 (build 19045)\n\nMatrix products: default\n  LAPACK version 3.12.1\n\nlocale:\n[1] LC_COLLATE=English_United States.utf8 \n[2] LC_CTYPE=English_United States.utf8   \n[3] LC_MONETARY=English_United States.utf8\n[4] LC_NUMERIC=C                          \n[5] LC_TIME=English_United States.utf8    \n\ntime zone: America/Chicago\ntzcode source: internal\n\nattached base packages:\n[1] stats     graphics  grDevices utils     datasets  methods   base     \n\nloaded via a namespace (and not attached):\n [1] compiler_4.5.0    fastmap_1.2.0     cli_3.6.5         tools_4.5.0      \n [5] htmltools_0.5.9   otel_0.2.0        rstudioapi_0.18.0 yaml_2.3.12      \n [9] rmarkdown_2.31    knitr_1.51        jsonlite_2.0.0    xfun_0.57        \n[13] digest_0.6.39     rlang_1.1.7       evaluate_1.0.5   \n\n\n\nQuarto version 1.10.18"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#open-office-hours-november-25-2026",
+    "href": "slides/2026/12_1_26/index.html#open-office-hours-november-25-2026",
+    "title": "R is for Authoring!!",
+    "section": "Open Office Hours (November 25, 2026)",
+    "text": "Open Office Hours (November 25, 2026)\n\n\n\nRecap session #157\nToday’s topic(s):\n\nHoliday Cards!!\n\nShared problem-solving\n\n\n    \n\n\n\n\n\n\nReminder – check it out!! \n\n\nFantastic  resource!!"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#admonitions",
+    "href": "slides/2026/12_1_26/index.html#admonitions",
+    "title": "R is for Authoring!!",
+    "section": "Admonitions!!",
+    "text": "Admonitions!!\n\n+{MyST}Extension\n\n\n\n\n\nten “admonitions”\nshared  origin (w )\n\ndropdown capable (e.g., collapsable)\nnative support with:\n\npip install jupyterlab_myst\n\n\n\n\n\n\n\n\n\nfive “alerts”\nrecommends adherence to significance hierarchy\nspecification indicated by “special blockquote”:\n\n&gt; [!NOTE]\n&gt; content goes here\n\n\n\n\n\n\n\n\n\nthirteen “callout” types\n\nsolid background color\nnestable!! \n\nspex similar to :\n\n&gt; [!faq]- How foldable?\n&gt; plus (+) or minus (-) directly \n&gt; after the type identifier.\n\n\n\n\n\n\n\n\n\nfive “ASCII–styled” callouts\n\ntransparent background\nundifferentiated spex (from plain–text):\n\nTIP: This is a tip\n\nTIP: Tip: Your waitress generously\nCAUTION: Caution: Watch your step \nWARNING: Warning: Ooh scary stuff!!!\nIMPORTANT: Important: Nothing else matters \nNOTE: Note: Take notes here"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#download-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e69667920666c61742d636f6c6f722d69636f6e733a646f776e6c6f6164203e7d7dthisb58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e69667920666c61742d636f6c6f722d69636f6e733a646f776e6c6f6164203e7d7d",
+    "href": "slides/2026/12_1_26/index.html#download-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e69667920666c61742d636f6c6f722d69636f6e733a646f776e6c6f6164203e7d7dthisb58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e69667920666c61742d636f6c6f722d69636f6e733a646f776e6c6f6164203e7d7d",
+    "title": "R is for Authoring!!",
+    "section": "download this!!",
+    "text": "download this!!\n\n\n\navailable on \nNOT operative within  slides\n“shortcode” specification:\n\n\n{{&lt; downloadthis pink.png &gt;}}\n\nOptional modifiers:\n\n\n\n\ndname = filename\nicon = bs symbol\n\n\n\n\ntype = button color\nlabel = button text"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e6966792064657669636f6e3a722073697a653d3278203e7d7d-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206d6174657269616c2d69636f6e2d7468656d653a71756172746f2073697a653d3278203e7d7d-session-info-november-25-2026",
+    "href": "slides/2026/12_1_26/index.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e6966792064657669636f6e3a722073697a653d3278203e7d7d-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206d6174657269616c2d69636f6e2d7468656d653a71756172746f2073697a653d3278203e7d7d-session-info-november-25-2026",
+    "title": "R is for Authoring!!",
+    "section": " &  Session Info (November 25, 2026):",
+    "text": "&  Session Info (November 25, 2026):\n\n\n\n\nR version 4.5.0 (2025-04-11 ucrt)\nPlatform: x86_64-w64-mingw32/x64\nRunning under: Windows 10 x64 (build 19045)\n\nMatrix products: default\n  LAPACK version 3.12.1\n\nlocale:\n[1] LC_COLLATE=English_United States.utf8 \n[2] LC_CTYPE=English_United States.utf8   \n[3] LC_MONETARY=English_United States.utf8\n[4] LC_NUMERIC=C                          \n[5] LC_TIME=English_United States.utf8    \n\ntime zone: America/Chicago\ntzcode source: internal\n\nattached base packages:\n[1] stats     graphics  grDevices utils     datasets  methods   base     \n\nloaded via a namespace (and not attached):\n [1] compiler_4.5.0    fastmap_1.2.0     cli_3.6.5         tools_4.5.0      \n [5] htmltools_0.5.9   otel_0.2.0        rstudioapi_0.18.0 yaml_2.3.12      \n [9] rmarkdown_2.31    knitr_1.51        jsonlite_2.0.0    xfun_0.57        \n[13] digest_0.6.39     rlang_1.1.7       evaluate_1.0.5   \n\n\n\nQuarto version 1.10.18"
+  },
+  {
+    "objectID": "slides/bookdown/christmas/index.html#section",
+    "href": "slides/bookdown/christmas/index.html#section",
+    "title": "Merry Christmas!!",
+    "section": "",
+    "text": "I spent a lot of discretionary time this year leveling–up my  game, however, I did set aside enough time to slay many mööses. There were antlers everywhere. It was utter mööseageddon!!\nWhile sifting thröugh the carnage, I had time to reflect that I’m grateful for friends and family & surprisingly disappointed that 3i Atlas is apparently more interested in Jupyter than Earth…\nI sincerely hope the new year brings you and your family preposterously overflowing levels of health and happiness!!\n– John-o"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#holiday-cards",
+    "href": "slides/2026/12_1_26/index.html#holiday-cards",
+    "title": "R is for Authoring!!",
+    "section": "Holiday Cards!!",
+    "text": "Holiday Cards!!"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#open-office-hours-november-27-2026",
+    "href": "slides/2026/12_1_26/index.html#open-office-hours-november-27-2026",
+    "title": "R is for Authoring!!",
+    "section": "Open Office Hours (November 27, 2026)",
+    "text": "Open Office Hours (November 27, 2026)\n\n\n\nRecap session #157\nToday’s topic(s):\n\nHoliday Cards!!\n\nShared problem-solving\n\n\n    \n\n\n\n\n\n\nReminder – check it out!! \n\n\nFantastic  resource!!"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e6966792064657669636f6e3a722073697a653d3278203e7d7d-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206d6174657269616c2d69636f6e2d7468656d653a71756172746f2073697a653d3278203e7d7d-session-info-november-27-2026",
+    "href": "slides/2026/12_1_26/index.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e6966792064657669636f6e3a722073697a653d3278203e7d7d-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206d6174657269616c2d69636f6e2d7468656d653a71756172746f2073697a653d3278203e7d7d-session-info-november-27-2026",
+    "title": "R is for Authoring!!",
+    "section": " &  Session Info (November 27, 2026):",
+    "text": "&  Session Info (November 27, 2026):\n\n\n\n\nR version 4.5.0 (2025-04-11 ucrt)\nPlatform: x86_64-w64-mingw32/x64\nRunning under: Windows 10 x64 (build 19045)\n\nMatrix products: default\n  LAPACK version 3.12.1\n\nlocale:\n[1] LC_COLLATE=English_United States.utf8 \n[2] LC_CTYPE=English_United States.utf8   \n[3] LC_MONETARY=English_United States.utf8\n[4] LC_NUMERIC=C                          \n[5] LC_TIME=English_United States.utf8    \n\ntime zone: America/Chicago\ntzcode source: internal\n\nattached base packages:\n[1] stats     graphics  grDevices utils     datasets  methods   base     \n\nloaded via a namespace (and not attached):\n [1] compiler_4.5.0    fastmap_1.2.0     cli_3.6.5         tools_4.5.0      \n [5] htmltools_0.5.9   otel_0.2.0        rstudioapi_0.18.0 yaml_2.3.12      \n [9] rmarkdown_2.31    knitr_1.51        jsonlite_2.0.0    xfun_0.57        \n[13] digest_0.6.39     rlang_1.1.7       evaluate_1.0.5   \n\n\n\nQuarto version 1.10.18"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#section",
+    "href": "slides/2026/12_1_26/index.html#section",
+    "title": "R is for Authoring!!",
+    "section": "",
+    "text": "christmas::xmastreeshape()"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#holiday-cards-elements",
+    "href": "slides/2026/12_1_26/index.html#holiday-cards-elements",
+    "title": "R is for Authoring!!",
+    "section": "Holiday Cards!! (Elements)",
+    "text": "Holiday Cards!! (Elements)\n\n\nImagery:\n\ntitle (card front)\ncontent (inside)\n\n---\ntitle-slide-attributes: \n  data-background-image: \n  data-background-opacity: \"\"\n---\n\n## {background-image=\"\" \nbackground-opacity=\"\"}\n\nFont(s):\n\nmessage\nsignature\n\n``{css}\n@import url('');\n\n.use {\n  font: \"\";\n}\n``\nYours Truly,\n[Scrooge BahHumbug]{.use}\n\nEffects:\n\n–based\n\n–based\n\n---\nfilters: \n  - snow \n  - confetti\n---\n\nlibrary(plotly)\nlibrary(gganimate)\nlibrary(animation)\n\n\n\nHosting another consideration (embed-resources: true option for sending .html file)\n\nmouse-wheel: true (also in YAML) for better user experience"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#holiday-cards-elementsbackground-imagehttpst3.ftcdn.netjpg06308782360_f_630878229_wc2xpupbqrlszduk1uny8c7tk71iuepb.jpg-background-opacity.2",
+    "href": "slides/2026/12_1_26/index.html#holiday-cards-elementsbackground-imagehttpst3.ftcdn.netjpg06308782360_f_630878229_wc2xpupbqrlszduk1uny8c7tk71iuepb.jpg-background-opacity.2",
+    "title": "R is for Authoring!!",
+    "section": "Holiday Cards!! (Elements){background-image=“https://t3.ftcdn.net/jpg/06/30/87/82/360_F_630878229_Wc2xpUpBQRlsZDuK1UNY8c7tK71iuEPb.jpg” background-opacity=“.2”}1",
+    "text": "Holiday Cards!! (Elements){background-image=“https://t3.ftcdn.net/jpg/06/30/87/82/360_F_630878229_Wc2xpUpBQRlsZDuK1UNY8c7tK71iuEPb.jpg” background-opacity=“.2”}1\n\n\nImagery:\n\ntitle (card front)\ncontent (inside)\n\n---\ntitle-slide-attributes: \n  data-background-image: \n  data-background-opacity: \"\"\n---\n\n## {background-image=\"\" \nbackground-opacity=\"\"}\n\nFont(s):\n\nmessage\nsignature\n\n``{css}\n@import url('');\n\n.use {\n  font: \"\";\n}\n``\nYours Truly,\n[Scrooge BahHumbug]{.use}\n\nEffects:\n\n–based\n\n–based\n\n---\nfilters: \n  - snow \n  - confetti\n---\n\nlibrary(plotly)\nlibrary(gganimate)\nlibrary(animation)\n\n\n\nHosting another consideration (embed-resources: true option for sending .html file)\n\nmouse-wheel: true (also in YAML) for better user experience\n\n\n\nembed-resources: true"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#holiday-cards-elementsembed-resources-true",
+    "href": "slides/2026/12_1_26/index.html#holiday-cards-elementsembed-resources-true",
+    "title": "R is for Authoring!!",
+    "section": "Holiday Cards!! (Elements)^embed-resources: true",
+    "text": "Holiday Cards!! (Elements)^embed-resources: true\n\n\nImagery:\n\ntitle (card front)\ncontent (inside)\n\n---\ntitle-slide-attributes: \n  data-background-image: \n  data-background-opacity: \"\"\n---\n\n## {background-image=\"\" \nbackground-opacity=\"\"}\n\nFont(s):\n\nmessage\nsignature\n\n``{css}\n@import url('');\n\n.use {\n  font: \"\";\n}\n``\nYours Truly,\n[Scrooge BahHumbug]{.use}\n\nEffects:\n\n–based\n\n–based\n\n---\nfilters: \n  - snow \n  - confetti\n---\n\nlibrary(plotly)\nlibrary(gganimate)\nlibrary(animation)\n\n\n\nHosting another consideration (embed-resources: true option for sending .html file)\n\nmouse-wheel: true (also in YAML) for better user experience"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#open-office-hours-november-28-2026",
+    "href": "slides/2026/12_1_26/index.html#open-office-hours-november-28-2026",
+    "title": "R is for Authoring!!",
+    "section": "Open Office Hours (November 28, 2026)",
+    "text": "Open Office Hours (November 28, 2026)\n\n\n\nRecap session #157\nToday’s topic(s):\n\nHoliday Cards!!\n\nShared problem-solving\n\n\n    \n\n\n\n\n\n\nReminder – check it out!! \n\n\nFantastic  resource!!"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/index.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e6966792064657669636f6e3a722073697a653d3278203e7d7d-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206d6174657269616c2d69636f6e2d7468656d653a71756172746f2073697a653d3278203e7d7d-session-info-november-28-2026",
+    "href": "slides/2026/12_1_26/index.html#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e6966792064657669636f6e3a722073697a653d3278203e7d7d-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2069636f6e696679206d6174657269616c2d69636f6e2d7468656d653a71756172746f2073697a653d3278203e7d7d-session-info-november-28-2026",
+    "title": "R is for Authoring!!",
+    "section": " &  Session Info (November 28, 2026):",
+    "text": "&  Session Info (November 28, 2026):\n\n\n\n\nR version 4.5.0 (2025-04-11 ucrt)\nPlatform: x86_64-w64-mingw32/x64\nRunning under: Windows 10 x64 (build 19045)\n\nMatrix products: default\n  LAPACK version 3.12.1\n\nlocale:\n[1] LC_COLLATE=English_United States.utf8 \n[2] LC_CTYPE=English_United States.utf8   \n[3] LC_MONETARY=English_United States.utf8\n[4] LC_NUMERIC=C                          \n[5] LC_TIME=English_United States.utf8    \n\ntime zone: America/Chicago\ntzcode source: internal\n\nattached base packages:\n[1] stats     graphics  grDevices utils     datasets  methods   base     \n\nloaded via a namespace (and not attached):\n [1] compiler_4.5.0    fastmap_1.2.0     cli_3.6.5         tools_4.5.0      \n [5] htmltools_0.5.9   otel_0.2.0        rstudioapi_0.18.0 yaml_2.3.12      \n [9] rmarkdown_2.31    knitr_1.51        jsonlite_2.0.0    xfun_0.57        \n[13] digest_0.6.39     rlang_1.1.7       evaluate_1.0.5   \n\n\n\nQuarto version 1.10.18"
+  },
+  {
+    "objectID": "slides/2026/12_1_26/test.html",
+    "href": "slides/2026/12_1_26/test.html",
+    "title": "Untitled",
+    "section": "",
+    "text": "Download"
   }
 ]
