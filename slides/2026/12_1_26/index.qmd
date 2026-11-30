@@ -140,7 +140,7 @@ Optional modifiers:
 :::
 
 ::: {.absolute style="bottom: -30px; left: -150px; width: 300px;" .tilt2}
-<a href="https://www.reddit.com/r/LaTeX/comments/ef80dy/christmas_card_i_made_includes_own_source_code_on/">
+<a href="https://github.com/Kamik423/christmas-card-2019">
   <img src="https://i.pinimg.com/736x/88/08/a2/8808a2720b275eec833048345ed6a757.jpg">
 </a>
 :::
