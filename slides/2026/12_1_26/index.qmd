@@ -134,13 +134,13 @@ Optional modifiers:
 :::
 
 ::: {.absolute style="top: 0px; right: -130px; width: 310px;" .tilt}
-<a href="https://medium.com/data-science/christmas-cards-81e7e1cce21c">
+<a href="https://github.com/Kamik423/christmas-card-2019#christmas-card-2019">
   <img src="https://i.ebayimg.com/images/g/BM8AAOSwpI1heYSB/s-l1200.jpg">
 </a>
 :::
 
 ::: {.absolute style="bottom: -30px; left: -150px; width: 300px;" .tilt2}
-<a href="https://github.com/Kamik423/christmas-card-2019">
+<a href="https://medium.com/data-science/christmas-cards-81e7e1cce21c">
   <img src="https://i.pinimg.com/736x/88/08/a2/8808a2720b275eec833048345ed6a757.jpg">
 </a>
 :::
