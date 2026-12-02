@@ -253,16 +253,17 @@ Quarto version `r quarto::quarto_version()`
 
 :::
 
-## 2026 Card{background-image="https://t3.ftcdn.net/jpg/06/30/87/82/360_F_630878229_Wc2xpUpBQRlsZDuK1UNY8c7tK71iuEPb.jpg" background-opacity=".2"} 
+## [2026 Card]{.noel .bigger}{background-image="https://t3.ftcdn.net/jpg/06/30/87/82/360_F_630878229_Wc2xpUpBQRlsZDuK1UNY8c7tK71iuEPb.jpg" background-opacity=".2"} 
 
 ::: {.columns}
 
 ::: {.column width="55%"}
 
-+ card requires [Quarto installation](https://quarto.org/docs/get-started/)
-+ for snow, [grab extension](https://github.com/EmilHvitfeldt/quarto-snow) & uncomment line numbers 10--11
-+ card message font specified on line numbers 58--62
-+ template card [available here](https://jtkulas.github.io/LiveStreams/slides/2026/christmas)
++ [final/tweaked card](https://jtkulas.github.io/LiveStreams/slides/2026/christmas) originates from same template {{< iconify akar-icons:arrow-right-thick >}}
++ requires [Quarto installation](https://quarto.org/docs/get-started/)
++ for snow, [install extension](https://github.com/EmilHvitfeldt/quarto-snow) & uncomment line #s 10--11
++ use `left`, `center`, or `right` (line #44) for message/image alignment (card front) 
+
 
 :::
 
@@ -338,3 +339,5 @@ engine: knitr
 :::
 
 :::
+
+![](https://images.seeklogo.com/logo-png/51/2/snoopy-christmas-tree-logo-png_seeklogo-511410.png){.absolute left="360" top="-60" height="250"}
