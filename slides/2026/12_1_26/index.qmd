@@ -253,3 +253,88 @@ Quarto version `r quarto::quarto_version()`
 
 :::
 
+## 2026 Card{background-image="https://t3.ftcdn.net/jpg/06/30/87/82/360_F_630878229_Wc2xpUpBQRlsZDuK1UNY8c7tK71iuEPb.jpg" background-opacity=".2"} 
+
+::: {.columns}
+
+::: {.column width="55%"}
+
++ card requires [Quarto installation](https://quarto.org/docs/get-started/)
++ for snow, [grab extension](https://github.com/EmilHvitfeldt/quarto-snow) & uncomment line numbers 10--11
++ card message font specified on line numbers 58--62
++ template card [available here](https://jtkulas.github.io/LiveStreams/slides/2026/christmas)
+
+:::
+
+::: {.column width="45%"}
+
+````{r}
+---
+title: "[Merry<br>Christmas!!]{.front}"
+format: revealjs
+title-slide-attributes: 
+  data-background-image: https://m.media-amazon.com/images/S/pv-target-images/04046a00ebb9cf808b3603176cc730774fa631fda92ea30bf15402317c59ce81._SX1080_FMjpg_.jpg
+#  data-background-opacity: ".2"
+mouse-wheel: true
+embed-resources: true
+engine: knitr
+#filters: 
+#  - snow
+---
+
+## {background-image="https://png.pngtree.com/thumb_back/fh260/background/20241002/pngtree-spread-the-joy-and-warmth-with-our-highquality-christmas-wallpaper-magical-image_16291676.jpg" background-opacity=".3"}
+
+::: {.columns .maindoc}
+
+::: {.column width="60%"}
+
+{{< lipsum 1 >}}
+
+:::
+
+::: {.column width="40%"}
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRReJkvMCqUWTUz39PcWA9MY7sx3QPWbe-JHhlaorZHA7KXCYxxuFjAI6nJ&s=10)
+
+[John--o]{.signature}
+
+:::
+
+:::
+
+```{scss}
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css?family=Hurricane');
+@import url('https://fonts.googleapis.com/css?family=Great Vibes');
+@import url('https://fonts.googleapis.com/css?family=Berkshire Swash');
+
+/*-- scss:rules --*/
+
+#title-slide {
+  text-align: left;
+}
+
+.signature {
+   font-family: Hurricane;
+   font-size: 2.5em;
+}
+
+.front {
+   font-family: Great Vibes;
+   color: #b5102c;
+   font-size: 1.5em;
+}
+
+.maindoc {
+   font-family: Berkshire Swash;
+   font-size: .8em;
+   color: #333333;
+}
+
+```
+````
+
+:::
+
+:::

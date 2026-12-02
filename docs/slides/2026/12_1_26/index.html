@@ -424,6 +424,85 @@ loaded via a namespace (and not attached):
 </div><div class="column" style="width:20%;">
 <p>Quarto version 1.10.18</p>
 </div></div>
+</section>
+<section id="card" class="slide level2" data-background-image="https://t3.ftcdn.net/jpg/06/30/87/82/360_F_630878229_Wc2xpUpBQRlsZDuK1UNY8c7tK71iuEPb.jpg" data-background-opacity=".2">
+<h2>2026 Card</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<ul>
+<li>card requires <a href="https://quarto.org/docs/get-started/">Quarto installation</a></li>
+<li>for snow, <a href="https://github.com/EmilHvitfeldt/quarto-snow">grab extension</a> &amp; uncomment line numbers 10–11</li>
+<li>card message font specified on line numbers 58–62</li>
+<li>template card <a href="https://jtkulas.github.io/LiveStreams/slides/2026/christmas">available here</a></li>
+</ul>
+</div><div class="column" style="width:45%;">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a aria-label="1"></a><span class="sc">---</span></span>
+<span id="cb6-2"><a aria-label="2"></a>title<span class="sc">:</span> <span class="st">"[Merry&lt;br&gt;Christmas!!]{.front}"</span></span>
+<span id="cb6-3"><a aria-label="3"></a>format<span class="sc">:</span> revealjs</span>
+<span id="cb6-4"><a aria-label="4"></a>title<span class="sc">-</span>slide<span class="sc">-</span>attributes<span class="sc">:</span> </span>
+<span id="cb6-5"><a aria-label="5"></a>  data<span class="sc">-</span>background<span class="sc">-</span>image<span class="sc">:</span> https<span class="sc">:</span><span class="er">//</span>m.media<span class="sc">-</span>amazon.com<span class="sc">/</span>images<span class="sc">/</span>S<span class="sc">/</span>pv<span class="sc">-</span>target<span class="sc">-</span>images<span class="sc">/</span><span class="dv">04046</span>a00ebb9cf808b3603176cc730774fa631fda92ea30bf15402317c59ce81._SX1080_FMjpg_.jpg</span>
+<span id="cb6-6"><a aria-label="6"></a><span class="co">#  data-background-opacity: ".2"</span></span>
+<span id="cb6-7"><a aria-label="7"></a>mouse<span class="sc">-</span>wheel<span class="sc">:</span> true</span>
+<span id="cb6-8"><a aria-label="8"></a>embed<span class="sc">-</span>resources<span class="sc">:</span> true</span>
+<span id="cb6-9"><a aria-label="9"></a>engine<span class="sc">:</span> knitr</span>
+<span id="cb6-10"><a aria-label="10"></a><span class="co">#filters: </span></span>
+<span id="cb6-11"><a aria-label="11"></a><span class="co">#  - snow</span></span>
+<span id="cb6-12"><a aria-label="12"></a><span class="sc">---</span></span>
+<span id="cb6-13"><a aria-label="13"></a></span>
+<span id="cb6-14"><a aria-label="14"></a><span class="do">## {background-image="https://png.pngtree.com/thumb_back/fh260/background/20241002/pngtree-spread-the-joy-and-warmth-with-our-highquality-christmas-wallpaper-magical-image_16291676.jpg" background-opacity=".3"}</span></span>
+<span id="cb6-15"><a aria-label="15"></a></span>
+<span id="cb6-16"><a aria-label="16"></a><span class="er">:::</span> {.columns .maindoc}</span>
+<span id="cb6-17"><a aria-label="17"></a></span>
+<span id="cb6-18"><a aria-label="18"></a><span class="sc">:::</span> {.column width<span class="ot">=</span><span class="st">"60%"</span>}</span>
+<span id="cb6-19"><a aria-label="19"></a></span>
+<span id="cb6-20"><a aria-label="20"></a>{{<span class="sc">&lt;</span> lipsum <span class="dv">1</span> <span class="sc">&gt;</span>}}</span>
+<span id="cb6-21"><a aria-label="21"></a></span>
+<span id="cb6-22"><a aria-label="22"></a><span class="sc">:::</span></span>
+<span id="cb6-23"><a aria-label="23"></a></span>
+<span id="cb6-24"><a aria-label="24"></a><span class="er">:::</span> {.column width<span class="ot">=</span><span class="st">"40%"</span>}</span>
+<span id="cb6-25"><a aria-label="25"></a></span>
+<span id="cb6-26"><a aria-label="26"></a><span class="sc">!</span>[](https<span class="sc">:</span><span class="er">//</span>encrypted<span class="sc">-</span>tbn0.gstatic.com<span class="sc">/</span>images?<span class="at">q=</span>tbn<span class="sc">:</span>ANd9GcRReJkvMCqUWTUz39PcWA9MY7sx3QPWbe<span class="sc">-</span>JHhlaorZHA7KXCYxxuFjAI6nJ<span class="sc">&amp;</span><span class="at">s=</span><span class="dv">10</span>)</span>
+<span id="cb6-27"><a aria-label="27"></a></span>
+<span id="cb6-28"><a aria-label="28"></a>[John<span class="sc">--</span>o]{.signature}</span>
+<span id="cb6-29"><a aria-label="29"></a></span>
+<span id="cb6-30"><a aria-label="30"></a><span class="sc">:::</span></span>
+<span id="cb6-31"><a aria-label="31"></a></span>
+<span id="cb6-32"><a aria-label="32"></a><span class="er">:::</span></span>
+<span id="cb6-33"><a aria-label="33"></a></span>
+<span id="cb6-34"><a aria-label="34"></a><span class="st">```</span><span class="at">{scss}</span></span>
+<span id="cb6-35"><a aria-label="35"></a><span class="at">/*-- scss:defaults --*/</span></span>
+<span id="cb6-36"><a aria-label="36"></a></span>
+<span id="cb6-37"><a aria-label="37"></a><span class="at">@import url('https://fonts.googleapis.com/css?family=Hurricane');</span></span>
+<span id="cb6-38"><a aria-label="38"></a><span class="at">@import url('https://fonts.googleapis.com/css?family=Great Vibes');</span></span>
+<span id="cb6-39"><a aria-label="39"></a><span class="at">@import url('https://fonts.googleapis.com/css?family=Berkshire Swash');</span></span>
+<span id="cb6-40"><a aria-label="40"></a></span>
+<span id="cb6-41"><a aria-label="41"></a><span class="at">/*-- scss:rules --*/</span></span>
+<span id="cb6-42"><a aria-label="42"></a></span>
+<span id="cb6-43"><a aria-label="43"></a><span class="at">#title-slide {</span></span>
+<span id="cb6-44"><a aria-label="44"></a><span class="at">  text-align: left;</span></span>
+<span id="cb6-45"><a aria-label="45"></a><span class="at">}</span></span>
+<span id="cb6-46"><a aria-label="46"></a></span>
+<span id="cb6-47"><a aria-label="47"></a><span class="at">.signature {</span></span>
+<span id="cb6-48"><a aria-label="48"></a><span class="at">   font-family: Hurricane;</span></span>
+<span id="cb6-49"><a aria-label="49"></a><span class="at">   font-size: 2.5em;</span></span>
+<span id="cb6-50"><a aria-label="50"></a><span class="at">}</span></span>
+<span id="cb6-51"><a aria-label="51"></a></span>
+<span id="cb6-52"><a aria-label="52"></a><span class="at">.front {</span></span>
+<span id="cb6-53"><a aria-label="53"></a><span class="at">   font-family: Great Vibes;</span></span>
+<span id="cb6-54"><a aria-label="54"></a><span class="at">   color: #b5102c;</span></span>
+<span id="cb6-55"><a aria-label="55"></a><span class="at">   font-size: 1.5em;</span></span>
+<span id="cb6-56"><a aria-label="56"></a><span class="at">}</span></span>
+<span id="cb6-57"><a aria-label="57"></a></span>
+<span id="cb6-58"><a aria-label="58"></a><span class="at">.maindoc {</span></span>
+<span id="cb6-59"><a aria-label="59"></a><span class="at">   font-family: Berkshire Swash;</span></span>
+<span id="cb6-60"><a aria-label="60"></a><span class="at">   font-size: .8em;</span></span>
+<span id="cb6-61"><a aria-label="61"></a><span class="at">   color: #333333;</span></span>
+<span id="cb6-62"><a aria-label="62"></a><span class="at">}</span></span>
+<span id="cb6-63"><a aria-label="63"></a></span>
+<span id="cb6-64"><a aria-label="64"></a><span class="st">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div></div>
 
 
 <div class="reveal-header">
