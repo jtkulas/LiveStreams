@@ -52,8 +52,9 @@
 @import url('https://fonts.googleapis.com/css?family=Cherish');
 @import url('https://fonts.googleapis.com/css?family=Kavoon');
 @import url('https://fonts.googleapis.com/css?family=Slabo 27px');
+@import url('https://fonts.googleapis.com/css?family=Rock Salt');
 
-$presentation-title-slide-text-align: right;
+$presentation-title-slide-text-align: left;
 
 .reveal .slide-logo {       /*-- use for small image renderings --*/
   max-height: unset !important;
@@ -238,6 +239,14 @@ $presentation-heading-text-shadow: 1px 1px white;  //#e9cee5
 
 .lineheight {
   line-height: 1 !important;
+}
+
+.glow {
+    text-shadow:
+    1px 1px 4px #04d9ff,
+    -1px -1px 4px #04d9ff,
+    5px 5px 5px white,
+    -5px -5px 5px white!important;
 }
 
 .red{
@@ -736,4 +745,10 @@ $presentation-heading-text-shadow: 1px 1px white;  //#e9cee5
 
 .myst {
   font-family: "Slabo 27px";
+}
+
+.tinkering {
+  font-family: "Rock Salt";
+  font-weight: normal !important;
+  color: #c21e56; // #ff13f0;
 }

@@ -1,0 +1,262 @@
+---
+title: "[R is for <br>Authoring!!]{.shadowsharp}" 
+author: 'OOH Session #159...<br>[{{< iconify fluent:settings-cog-multiple-20-regular style="color: #e46676;" >}} Extension {{< iconify game-icons:hammer-nails style="color: #d1b6b4;" >}}<br>{{< iconify game-icons:hammer-nails style="color: #d1b6b4;" >}} Tinkering {{< iconify fluent:settings-cog-multiple-20-regular style="color: #e46676;" >}}]{.tinkering .bigger .glow}'
+title-slide-attributes: 
+  data-background-image: /img/santaworkshop.jpg
+  data-background-opacity: ".6"
+format: 
+  revealjs:
+    mouse-wheel: true              
+    slide-tone: false
+    transition: convex
+    transition-speed: slow
+    code-overflow: wrap              ## has never "worked"
+    theme: ../../../css/theming2026.scss 
+    logo: https://png.pngtree.com/png-vector/20230814/ourmid/pngtree-an-illustration-of-a-couple-of-elves-in-their-workshop-vector-png-image_6906477.png
+    footer-logo-link: "https://github.com/jtkulas/LiveStreams"  
+    preview-links: false      ## true brings up iframe window instead of "site"
+    code-annotations: hover   ## select
+engine: knitr                 ## not picking up inline codes
+filters: 
+  - reveal-header
+#  - snow 
+#  - live-questions
+# bibliography: bib.bib
+execute: 
+  eval: false       ## for fenced code 
+  echo: true
+#revealjs-plugins:
+#  - live-questions
+#live-questions:
+#  server: https://live-questions2.jtkulas.workers.dev   # your server (step 3)
+#  session: stats101-week3                               # one room per talk
+---
+
+## Open Office Hours <br>(`r format(Sys.Date(),"%B %d, %Y")`) 
+
+::: {.columns}
+::: {.column width="55%"}
++ Recap session #158
++ Today's topic(s):
+    + [{{< iconify fluent:settings-cog-multiple-20-regular style="color: #e46676;" >}} Extension {{< iconify game-icons:hammer-nails style="color: #d1b6b4;" >}}<br>{{< iconify game-icons:hammer-nails style="color: #d1b6b4;" >}} Tinkering {{< iconify fluent:settings-cog-multiple-20-regular style="color: #e46676;" >}}]{.tinkering .bigger .glow}
++ Shared problem-solving
+
+:::
+
+::: {.column width="45%"}
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+::: {.callout-note}
+## Reminder -- check it out!! {{< iconify emojione-v1:blue-book >}}{{< iconify emojione-v1:green-book >}}
+Fantastic [{{< iconify material-icon-theme:quarto >}} resource!! ](https://qmd4sci.njtierney.com/) 
+:::
+
+:::
+
+:::
+
+::: {.absolute style="top: 170px; right: -120px; width:550px;"}
+<a href="https://jtkulas.github.io/LiveStreams/slides/2026/12_1_26">
+  <img src="/img/title158.JPG">
+</a>
+:::
+
+![](https://static.vecteezy.com/system/resources/previews/015/241/249/non_2x/glowing-neon-arrow-doodle-transparent-free-png.png){.absolute top="165" left="385" width="200"}
+
+# Recap of Session <br>#157:
+
+![](https://pngimg.com/uploads/sticky_note/sticky_note_PNG18952.png){.absolute right="100"}
+
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFIH8L-yvmlm-YRliLP33g5dxsXUBbJkl6XeldWVQEsaY5rnlrETvIAAFB4ejwlC8efN_cmJnPlAItPZ0_gUPQ0wIcND3lRpGU2CQ-DOWfz7UtLTt10TQdWiov_iXOp6Cw-vjf9_aAnNM/s640/vintage+Bugs+Bunny+Christmas+cards1c.jpg){.absolute top="290" right="140" height="190" .tiltpostit}
+
+## [{{< iconify withicons-christmas:wreath >}}{{< iconify withicons-bauhaus:santa-hat >}} Holiday Cards!! {{< iconify withicons-liquid:holly >}}{{< iconify fluent-emoji-flat:snowman >}}]{.noel .bigger}{background-image="https://t3.ftcdn.net/jpg/06/30/87/82/360_F_630878229_Wc2xpUpBQRlsZDuK1UNY8c7tK71iuEPb.jpg" background-opacity=".2"}
+
+::: {.panel-tabset}
+
+### Foundation
+
+:::::: {.columns}
+
+:::: {.column width="65%"}
+
++ {{< iconify selfhst:reveal-js >}}--based  
+  + "title" = card front
+  + 1^st^ slide = innards  
+  
++ starter template [available here](https://jtkulas.github.io/LiveStreams/slides/2026/12_1_26/#/card)  
++ use [project folder](https://support.posit.co/hc/en-us/articles/200526207-Using-RStudio-Projects) for effects & local images (e.g., family picture)
+
+::::
+
+:::: {.column width="35%"}
+
+::: {.absolute style="width:50%;"}
+<a href="https://jtkulas.github.io/LiveStreams/slides/2026/christmas/#/title-slide">
+  <img src="/img/christmas26title.JPG">
+</a>
+:::
+
+::::
+
+::::::
+
+### Components
+
+::: {.columns}
+
+::: {.column width="33%"}
+
+#### [Backgrounds]{.noel}
+
+:::
+
+::: {.column width="33%"}
+
+#### [Images]{.noel}
+
+:::
+
+::: {.column width="34%"}
+
+#### [Effects]{.noel}
+
+:::
+
+:::
+
+### Sharing
+
+```{r}
+#| echo: false
+#| output: asis
+#| eval: true
+publish <- rsicons::icon("rsconnectDeploy", height = 40, output = "tag")
+```
+
+::: {.columns}
+
+::: {.column width="65%"}
+
++ `embed-resources: true` should work for basic formatting & images
+  + send .html file as e--mail attachment
++ more elaborate effects may be more reliable with an online hosting service &nbsp;&nbsp;&nbsp; {{< iconify line-md:chevron-triple-right >}}{{< iconify line-md:chevron-triple-right style="color: #bbe8a5" >}}{{< iconify line-md:chevron-triple-right style="color: #a0e67e" >}}{{< iconify line-md:chevron-triple-right style="color: #8ee067" >}}{{< iconify line-md:chevron-triple-right style="color: #7cdb4f" >}}{{< iconify line-md:chevron-triple-right style="color: #6ad437" >}}{{< iconify line-md:chevron-triple-right style="color: #59c724" >}}{{< iconify line-md:upload-twotone-loop rotate="90deg" style="color: #4CBB17;" >}}
+
+:::
+
+::: {.column width="35%"}
+
+#### [Hosting:]{.noel}
+
++ look for the `r publish` symbol (in {{< iconify devicon:rstudio >}})
++ wizard has (free) options -- will likely need to "sign up"
+
+:::
+
+:::
+
+:::
+
+# Today...
+
+![](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeG1uZm9zMnl2bHR2cGRyMmMzdmx1dmVlZHNzcnJrb2kycTE2aW5rOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7buaPve2wkHHPwME/giphy.gif)
+
+## [{{< iconify fluent:settings-cog-multiple-20-regular style="color: #e46676;" >}} Extension Tinkering {{< iconify game-icons:hammer-nails style="color: #d1b6b4;" >}}]{.tinkering .glow}
+
+::: {.columns}
+
+::: {.column width="35%" .fragment .semi-fade-out fragment-index=1}
+
+### [Imagery:]{.noel}  
+
++ title (card front)
++ content (inside)
+
+```
+---
+title-slide-attributes: 
+  data-background-image: 
+  data-background-opacity: ""
+---
+
+## {background-image="" 
+background-opacity=""}
+```
+
+:::
+
+::: {.column width="33%" .fragment .fade-in-then-semi-out fragment-index=1}
+
+### [Font(s):]{.noel}
+
++ message
++ signature
+
+````
+``{css}
+@import url('');
+
+.use {
+  font: "";
+}
+``
+Yours Truly,
+[Scrooge BahHumbug]{.use}
+````
+
+:::
+
+::: {.column width="32%" .fragment fragment-index=2}
+
+### [Effects:]{.noel}  
+
++ {{< iconify selfhst:reveal-js >}}--based  
++ {{< iconify devicon:r >}}--based
+
+```
+---
+filters: 
+  - snow 
+  - confetti
+---
+
+library(plotly)
+library(gganimate)
+library(animation)
+```
+
+
+:::
+
+:::
+
+::: {.notes}
+
++ Hosting another consideration (`embed-resources: true` option for sending .html file)  
++ `mouse-wheel: true` (also in YAML) for better user experience
+
+:::
+
+## {{< iconify devicon:r size=2x >}} & {{< iconify material-icon-theme:quarto size=2x >}} Session Info (`r format(Sys.Date(),"%B %d, %Y")`): 
+
+::: {.columns}
+
+::: {.column width="80%"}
+```{r}
+#| echo: false
+#| eval: true
+sessionInfo()
+```
+:::
+
+::: {.column width="20%"}
+
+Quarto version `r quarto::quarto_version()`  
+
+:::
+
+:::

@@ -44,6 +44,10 @@ Merry Christmas & Happy New Year,
 
 :::
 
+![](https://pngimg.com/uploads/christmas_ball/christmas_ball_PNG367.png){.absolute bottom="-40" left="-260" height="300"}
+
+![](https://static.vecteezy.com/system/resources/previews/087/661/592/non_2x/christmas-holly-corner-garland-for-holiday-free-png.png){.absolute right="-30" top="-70" height="250" .twist}
+
 ```{scss}
 /*-- scss:defaults --*/
 
@@ -75,4 +79,9 @@ Merry Christmas & Happy New Year,
    color: #333333;
 }
 
+.twist {
+   transform: rotate(90deg);
+}
+
 ```
+
