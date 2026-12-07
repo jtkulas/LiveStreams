@@ -89,7 +89,7 @@ Fantastic [{{< iconify material-icon-theme:quarto >}} resource!! ](https://qmd4s
   + 1^st^ slide = innards  
   
 + starter template [available here](https://jtkulas.github.io/LiveStreams/slides/2026/12_1_26/#/card)  
-+ use [project folder](https://support.posit.co/hc/en-us/articles/200526207-Using-RStudio-Projects) for effects & local images (e.g., family picture)
++ content & styling ([via css chunk](https://pkg.yihui.org/rmarkdown-book/language-engines#javascript-and-css)) contained within one .qmd
 
 ::::
 
@@ -109,21 +109,74 @@ Fantastic [{{< iconify material-icon-theme:quarto >}} resource!! ](https://qmd4s
 
 ::: {.columns}
 
-::: {.column width="33%"}
+::: {.column width="35%" .fragment .semi-fade-out fragment-index=1}
 
-#### [Backgrounds]{.noel}
+#### [Backgrounds:]{.noel}
+
+::: {.Smaller}
+
+```{r}
+---
+title-slide-attributes: 
+  data-background-image: 
+  data-background-opacity: ""   #<1>
+---
+
+## {background-image="" 
+background-opacity=""}
+```
+1. ranges from 0 (transparent) to 1 (opaque) -- play with different values to best accommodate both imagery & text
+
+````{r}
+```{css}
+#title-slide {
+  text-align: left; #<1>
+}
+```
+````
+1. use values of `left`, `right`, or `center` to accommodate different card front imagery
 
 :::
 
-::: {.column width="33%"}
+:::
 
-#### [Images]{.noel}
+::: {.column width="33%" .fragment .fade-in-then-semi-out fragment-index=1}
+
+#### [Images:]{.noel}
+
+::: {.Smaller}
+
++ template used online images (so everyone would have access)  
++ for local images (e.g., family pic), use a [project folder](https://support.posit.co/hc/en-us/articles/200526207-Using-RStudio-Projects)
 
 :::
 
-::: {.column width="34%"}
+:::
 
-#### [Effects]{.noel}
+::: {.column width="32%" .fragment fragment-index=2}
+
+#### [Effects:]{.noel}
+
+::: {.Smaller}
+
++ {{< iconify selfhst:reveal-js >}}--based  
++ {{< iconify devicon:r >}}--based
+
+```{r}
+---
+filters: 
+  - snow          #<1> 
+  - confetti      #<2>
+---
+
+library(plotly)
+library(gganimate)
+library(animation)
+```
+1. installation from {{< iconify octicon:lockup-github-16 >}} described [here](https://github.com/EmilHvitfeldt/quarto-snow#installation) 
+2. installation from {{< iconify octicon:lockup-github-16 >}} described [here](https://github.com/ArthurData/quarto-confetti#installation) 
+
+:::
 
 :::
 
@@ -135,7 +188,7 @@ Fantastic [{{< iconify material-icon-theme:quarto >}} resource!! ](https://qmd4s
 #| echo: false
 #| output: asis
 #| eval: true
-publish <- rsicons::icon("rsconnectDeploy", height = 40, output = "tag")
+publish <- rsicons::icon("rsconnectDeploy", height = 40, output = "tag") |> htmltools::tagAppendAttributes(style="vertical-align: middle;")
 ```
 
 ::: {.columns}
@@ -169,77 +222,21 @@ publish <- rsicons::icon("rsconnectDeploy", height = 40, output = "tag")
 
 ::: {.columns}
 
-::: {.column width="35%" .fragment .semi-fade-out fragment-index=1}
-
-### [Imagery:]{.noel}  
-
-+ title (card front)
-+ content (inside)
-
-```
----
-title-slide-attributes: 
-  data-background-image: 
-  data-background-opacity: ""
----
-
-## {background-image="" 
-background-opacity=""}
-```
+::: {.column width="48%"}
 
 :::
 
-::: {.column width="33%" .fragment .fade-in-then-semi-out fragment-index=1}
+::: {.column width="52%"}
 
-### [Font(s):]{.noel}
-
-+ message
-+ signature
-
-````
-``{css}
-@import url('');
-
-.use {
-  font: "";
-}
-``
-Yours Truly,
-[Scrooge BahHumbug]{.use}
-````
-
-:::
-
-::: {.column width="32%" .fragment fragment-index=2}
-
-### [Effects:]{.noel}  
-
-+ {{< iconify selfhst:reveal-js >}}--based  
-+ {{< iconify devicon:r >}}--based
-
-```
----
-filters: 
-  - snow 
-  - confetti
----
-
-library(plotly)
-library(gganimate)
-library(animation)
-```
-
++ [{{< iconify material-icon-theme:quarto >}} extensions](https://quarto.org/docs/extensions/) facilitate capabilities *not included* in [base distribution](https://quarto.org/docs/get-started/)  
++ maybe you like general idea but would like slightly different execution {{< iconify noto:thinking-face >}}
++ local copy is "yours" (go ahead & play around) 
 
 :::
 
 :::
 
-::: {.notes}
-
-+ Hosting another consideration (`embed-resources: true` option for sending .html file)  
-+ `mouse-wheel: true` (also in YAML) for better user experience
-
-:::
+![](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExenpoZTJ1aXgwZWVteXA2a3d2MHY0dnR0YTk3ZmN3NzdleHcxMXo5OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT3i0SWmmvwSUzgVkk/giphy.gif){.absolute left="-10" bottom="150"}
 
 ## {{< iconify devicon:r size=2x >}} & {{< iconify material-icon-theme:quarto size=2x >}} Session Info (`r format(Sys.Date(),"%B %d, %Y")`): 
 
