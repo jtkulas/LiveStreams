@@ -25,6 +25,9 @@ filters:
 execute: 
   eval: false       ## for fenced code 
   echo: true
+extensions:
+  animate:
+    enabled: true
 #revealjs-plugins:
 #  - live-questions
 #live-questions:
@@ -195,9 +198,9 @@ publish <- rsicons::icon("rsconnectDeploy", height = 40, output = "tag") |> html
 
 ::: {.column width="65%"}
 
-+ `embed-resources: true` should work for basic formatting & images
++ [`embed-resources: true`]{.smaller} should support basic formatting & images
   + send .html file as e--mail attachment
-+ more elaborate effects may be more reliable with an online hosting service &nbsp;&nbsp;&nbsp; {{< iconify line-md:chevron-triple-right >}}{{< iconify line-md:chevron-triple-right style="color: #bbe8a5" >}}{{< iconify line-md:chevron-triple-right style="color: #a0e67e" >}}{{< iconify line-md:chevron-triple-right style="color: #8ee067" >}}{{< iconify line-md:chevron-triple-right style="color: #7cdb4f" >}}{{< iconify line-md:chevron-triple-right style="color: #6ad437" >}}{{< iconify line-md:chevron-triple-right style="color: #59c724" >}}{{< iconify line-md:upload-twotone-loop rotate="90deg" style="color: #4CBB17;" >}}
++ more {{< iconify streamline-ultimate-color:amusement-park-balloon >}} {{< animate heartBeat "elaborate" repeat=infinite >}} {{< iconify emojione-v1:party-popper >}} effects may be more reliable with an online hosting service &nbsp;&nbsp;&nbsp; {{< iconify line-md:chevron-triple-right >}}{{< iconify line-md:chevron-triple-right style="color: #bbe8a5" >}}{{< iconify line-md:chevron-triple-right style="color: #a0e67e" >}}{{< iconify line-md:chevron-triple-right style="color: #8ee067" >}}{{< iconify line-md:chevron-triple-right style="color: #7cdb4f" >}}{{< iconify line-md:chevron-triple-right style="color: #6ad437" >}}{{< iconify line-md:chevron-triple-right style="color: #59c724" >}}{{< iconify line-md:upload-twotone-loop rotate="90deg" style="color: #4CBB17;" >}}
 
 :::
 
@@ -236,7 +239,7 @@ publish <- rsicons::icon("rsconnectDeploy", height = 40, output = "tag") |> html
 
 :::
 
-![](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExenpoZTJ1aXgwZWVteXA2a3d2MHY0dnR0YTk3ZmN3NzdleHcxMXo5OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT3i0SWmmvwSUzgVkk/giphy.gif){.absolute left="-10" bottom="150"}
+![](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2NmM2YwajQydGRpNmM3anRkNHAxa3FnNGE0aWc4bzRrZmVqbmZwbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/V1PBYSsK4U9qSyuVi9/giphy.gif){.absolute left="-30" bottom="70"}
 
 ## {{< iconify devicon:r size=2x >}} & {{< iconify material-icon-theme:quarto size=2x >}} Session Info (`r format(Sys.Date(),"%B %d, %Y")`): 
 
