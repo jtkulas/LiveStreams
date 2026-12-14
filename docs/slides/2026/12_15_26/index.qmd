@@ -1,0 +1,172 @@
+---
+title: "[R is for <br>Authoring!!]{.shadowsharp}" 
+author: 'OOH Session #160...<br>[{{< iconify emojione:wrapped-gift >}}Fun &<br> Games!!{{< iconify noto:teddy-bear >}}]{.games .Bigger}'
+title-slide-attributes: 
+  data-background-image: /img/grinch26.jpg
+  data-background-opacity: ".8"
+format: 
+  revealjs:
+    mouse-wheel: true              
+    slide-tone: false
+    transition: convex
+    transition-speed: slow
+    code-overflow: wrap              ## has never "worked"
+    theme: ../../../css/theming2026.scss 
+    logo: https://officialpsds.com/imageview/rz/v5/rzv5lz_large.png?1702769575
+    footer-logo-link: "https://github.com/jtkulas/LiveStreams"  
+    preview-links: false      ## true brings up iframe window instead of "site"
+    code-annotations: hover   ## select
+engine: knitr                 ## not picking up inline codes
+filters: 
+  - reveal-header
+#  - snow 
+#  - live-questions
+# bibliography: bib.bib
+execute: 
+  eval: false       ## for fenced code 
+  echo: true
+extensions:
+  animate:
+    enabled: true
+#revealjs-plugins:
+#  - live-questions
+#live-questions:
+#  server: https://live-questions2.jtkulas.workers.dev   # your server (step 3)
+#  session: stats101-week3                               # one room per talk
+---
+
+## Open Office Hours <br>(`r format(Sys.Date(),"%B %d, %Y")`) 
+
+::: {.columns}
+::: {.column width="55%"}
++ Recap session #158
++ Today's topic(s):
+    + [[{{< iconify emojione:wrapped-gift >}}Fun &<br> Games!!{{< iconify noto:teddy-bear >}}]{.games .bigger}](https://cran.r-project.org/web/packages/fun/fun.pdf)
++ Shared problem-solving
+
+:::
+
+::: {.column width="45%"}
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+::: {.callout-note}
+## Reminder -- check it out!! {{< iconify emojione-v1:blue-book >}}{{< iconify emojione-v1:green-book >}}
+Fantastic [{{< iconify material-icon-theme:quarto >}} resource!! ](https://qmd4sci.njtierney.com/) 
+:::
+
+:::
+
+:::
+
+::: {.absolute style="top: 170px; right: -120px; width:550px;"}
+<a href="https://jtkulas.github.io/LiveStreams/slides/2026/12_8_26">
+  <img src="/img/title159.JPG">
+</a>
+:::
+
+![](https://static.vecteezy.com/system/resources/previews/015/241/249/non_2x/glowing-neon-arrow-doodle-transparent-free-png.png){.absolute top="165" left="385" width="200"}
+
+# Recap of Session <br>#158:
+
+![](https://pngimg.com/uploads/sticky_note/sticky_note_PNG18952.png){.absolute right="100"}
+
+![](https://upload.wikimedia.org/wikipedia/commons/e/e0/Tools_clipart.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original){.absolute top="285" right="120" height="190" .tiltpostit}
+
+## [{{< iconify fluent:settings-cog-multiple-20-regular style="color: #e46676;" >}} Extension Tinkering {{< iconify game-icons:hammer-nails style="color: #d1b6b4;" >}}]{.tinkering .glow}
+
+
+::: {.columns}
+
+::: {.column width="52%"}
+
++ [{{< iconify material-icon-theme:quarto >}} extensions](https://quarto.org/docs/extensions/) facilitate capabilities *not included* in [base distribution](https://quarto.org/docs/get-started/)  
++ local copy is "yours" (safe to customize) 
++ slightly different execution 
++ [code cleaner](https://beautifier.io/) might help{{< iconify noto:magnifying-glass-tilted-right >}}
+
+:::
+
+::: {.column width="48%"}
+
+[swap out [[fonts]{style="font-family:Dancing Script;"}](https://github.com/jtkulas/recletters-typst/blob/main/_extensions/recletters/typst-template.typ):  ]{.fragment fragment-index=1}
+
+<br>
+<br>
+<br>
+
+[[focal elements](https://github.com/EmilHvitfeldt/quarto-snow/blob/main/_extensions/snow/assets/snowflakes.min.js) of capability:]{.fragment fragment-index=3}
+
+
+[![](/img/bullwinklesig1.JPG)]{.absolute right="150" top="215" height="170" .fragment fragment-index=1}
+![](/img/bullwinklesig2.JPG){.absolute right="-150" top="150" height="160" .fragment fragment-index=2}
+
+::: {.absolute style="bottom: 50px; right: 120px; width:350px;" .fragment fragment-index=3}
+<a href="https://jtkulas.github.io/LiveStreams/slides/2026/christmas/#/title-slide">
+  <img src="/img/christmas26snow.JPG">
+</a>
+:::
+
+::: {.absolute style="bottom: 0px; right: -150px; width:350px;" .fragment fragment-index=4}
+<a href="https://jtkulas.github.io/LiveStreams/slides/2026/valentine/#/sappy-sentiment-goes-here">
+  <img src="/img/valentine.JPG">
+</a>
+:::
+
+:::
+
+:::
+
+# Today...
+
+![](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmFnZ3R6d2txemJxcWF3emI4Yjd3MmI3dTVocTM2NWV0dG00Mjc2aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KcPhY4Kmqinsc/giphy.gif)
+
+## [[{{< iconify emojione:wrapped-gift >}}Fun & Games!!{{< iconify noto:teddy-bear >}}]{.games .bigger}](https://cran.r-project.org/web/packages/fun/fun.pdf)
+
+::: {.absolute style="top: 100px; right: -150px; width:400px;"}
+<a href="https://cran.r-project.org/web/packages/lightsout/lightsout.pdf">
+  <img src="https://i0.wp.com/helio-lights.com/wp-content/uploads/2024/08/pablodesigns_grid-lead_carousel.jpg?fit=940%2C529&quality=80&ssl=1">
+</a>
+:::
+
+::: {.absolute style="bottom: 30px; right: 250px;" width="600"}
+<a href="https://cran.r-project.org/web/packages/sudoku/sudoku.pdf">
+  <img src="https://img.magnific.com/free-vector/sudoku-logo-design-with-pencil_1308-114893.jpg?semt=ais_hybrid&w=740&q=80">
+</a>
+:::
+
+::: {.absolute style="bottom: 130px; left: -90px;" width="300"}
+<a href="https://cran.r-project.org/web/packages/sokoban/sokoban.pdf">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Sokoban_ani.gif/250px-Sokoban_ani.gif?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail">
+</a>
+:::
+
+::: {.absolute style="bottom: 0px; right: -70px;" width="300"}
+<a href="https://github.com/rlesur/rcade">
+  <img src="https://png.pngtree.com/png-vector/20230728/ourmid/pngtree-arcade-clipart-cartoon-illustration-of-retro-arcade-and-game-machines-vector-png-image_6799123.png">
+</a>
+:::
+
+## {{< iconify devicon:r size=2x >}} & {{< iconify material-icon-theme:quarto size=2x >}} Session Info (`r format(Sys.Date(),"%B %d, %Y")`): 
+
+::: {.columns}
+
+::: {.column width="80%"}
+```{r}
+#| echo: false
+#| eval: true
+sessionInfo()
+```
+:::
+
+::: {.column width="20%"}
+
+Quarto version `r quarto::quarto_version()`  
+
+:::
+
+:::

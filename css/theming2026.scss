@@ -53,6 +53,7 @@
 @import url('https://fonts.googleapis.com/css?family=Kavoon');
 @import url('https://fonts.googleapis.com/css?family=Slabo 27px');
 @import url('https://fonts.googleapis.com/css?family=Rock Salt');
+@import url('https://fonts.googleapis.com/css?family=Peralta');
 
 $presentation-title-slide-text-align: left;
 
@@ -747,4 +748,10 @@ $presentation-heading-text-shadow: 1px 1px white;  //#e9cee5
   font-family: "Rock Salt";
   font-weight: normal !important;
   color: #c21e56; // #ff13f0;
+}
+
+.games {
+  font-family: "Peralta";
+//  font-weight: normal !important;
+  color: #fcba03; 
 }
