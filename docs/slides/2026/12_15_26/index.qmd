@@ -39,7 +39,7 @@ extensions:
 
 ::: {.columns}
 ::: {.column width="55%"}
-+ Recap session #158
++ Recap session #159
 + Today's topic(s):
     + [[{{< iconify emojione:wrapped-gift >}}Fun &<br> Games!!{{< iconify noto:teddy-bear >}}]{.games .bigger}](https://cran.r-project.org/web/packages/fun/fun.pdf)
 + Shared problem-solving
